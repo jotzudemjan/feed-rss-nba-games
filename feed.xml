@@ -3,9 +3,44 @@
   <channel>
     <title>jotzudemjan/feed-rss-nba-games</title>
     <link>https://github.com/jotzudemjan/feed-rss-nba-games</link>
-    <description>NBA-Spiele der Saison 2026/27, Stand 28.11.2026, 17:11 Uhr (Europe/Berlin)</description>
+    <description>NBA-Spiele der Saison 2026/27, Stand 29.11.2026, 17:10 Uhr (Europe/Berlin)</description>
     <language>de-de</language>
-    <lastBuildDate>Sat, 28 Nov 2026 16:11 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 16:10 GMT</lastBuildDate>
+    <item>
+      <title>PHI @ HOU</title>
+      <link>https://www.basketball-reference.com/boxscores/202611280HOU.html</link>
+      <guid isPermaLink="true">https://www.basketball-reference.com/boxscores/202611280HOU.html</guid>
+      <pubDate>Sun, 29 Nov 2026 01:30 GMT</pubDate>
+      <description><![CDATA[<p><strong>93 – 131</strong></p><p><a href="https://www.basketball-reference.com/boxscores/202611280HOU.html">Boxscore</a></p>]]></description>
+    </item>
+    <item>
+      <title>IND @ CHI</title>
+      <link>https://www.basketball-reference.com/boxscores/202611280CHI.html</link>
+      <guid isPermaLink="true">https://www.basketball-reference.com/boxscores/202611280CHI.html</guid>
+      <pubDate>Sun, 29 Nov 2026 01:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>107 – 108</strong></p><p><a href="https://www.basketball-reference.com/boxscores/202611280CHI.html">Boxscore</a></p>]]></description>
+    </item>
+    <item>
+      <title>OKC @ MIL</title>
+      <link>https://www.basketball-reference.com/boxscores/202611280MIL.html</link>
+      <guid isPermaLink="true">https://www.basketball-reference.com/boxscores/202611280MIL.html</guid>
+      <pubDate>Sun, 29 Nov 2026 01:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>111 – 119</strong></p><p><a href="https://www.basketball-reference.com/boxscores/202611280MIL.html">Boxscore</a></p>]]></description>
+    </item>
+    <item>
+      <title>BKN @ CHA</title>
+      <link>https://www.basketball-reference.com/boxscores/202611280CHO.html</link>
+      <guid isPermaLink="true">https://www.basketball-reference.com/boxscores/202611280CHO.html</guid>
+      <pubDate>Sat, 28 Nov 2026 23:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>118 – 116</strong></p><p><a href="https://www.basketball-reference.com/boxscores/202611280CHO.html">Boxscore</a></p>]]></description>
+    </item>
+    <item>
+      <title>ORL @ WAS</title>
+      <link>https://www.basketball-reference.com/boxscores/202611280WAS.html</link>
+      <guid isPermaLink="true">https://www.basketball-reference.com/boxscores/202611280WAS.html</guid>
+      <pubDate>Sat, 28 Nov 2026 22:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>116 – 91</strong></p><p><a href="https://www.basketball-reference.com/boxscores/202611280WAS.html">Boxscore</a></p>]]></description>
+    </item>
     <item>
       <title>NOP @ LAC</title>
       <link>https://www.basketball-reference.com/boxscores/202611270LAC.html</link>
