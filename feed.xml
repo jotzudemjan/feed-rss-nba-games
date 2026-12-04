@@ -3,9 +3,30 @@
   <channel>
     <title>jotzudemjan/feed-rss-nba-games</title>
     <link>https://github.com/jotzudemjan/feed-rss-nba-games</link>
-    <description>NBA-Spiele der Saison 2026/27, Stand 03.12.2026, 17:11 Uhr (Europe/Berlin)</description>
+    <description>NBA-Spiele der Saison 2026/27, Stand 04.12.2026, 17:10 Uhr (Europe/Berlin)</description>
     <language>de-de</language>
-    <lastBuildDate>Thu, 03 Dec 2026 16:11 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 16:10 GMT</lastBuildDate>
+    <item>
+      <title>UTA @ POR</title>
+      <link>https://www.basketball-reference.com/boxscores/202612030POR.html</link>
+      <guid isPermaLink="true">https://www.basketball-reference.com/boxscores/202612030POR.html</guid>
+      <pubDate>Fri, 04 Dec 2026 03:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>109 – 118</strong></p><p><a href="https://www.basketball-reference.com/boxscores/202612030POR.html">Boxscore</a></p>]]></description>
+    </item>
+    <item>
+      <title>CLE @ CHI</title>
+      <link>https://www.basketball-reference.com/boxscores/202612030CHI.html</link>
+      <guid isPermaLink="true">https://www.basketball-reference.com/boxscores/202612030CHI.html</guid>
+      <pubDate>Fri, 04 Dec 2026 01:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>116 – 104</strong></p><p><a href="https://www.basketball-reference.com/boxscores/202612030CHI.html">Boxscore</a></p>]]></description>
+    </item>
+    <item>
+      <title>WAS @ MIA</title>
+      <link>https://www.basketball-reference.com/boxscores/202612030MIA.html</link>
+      <guid isPermaLink="true">https://www.basketball-reference.com/boxscores/202612030MIA.html</guid>
+      <pubDate>Fri, 04 Dec 2026 00:30 GMT</pubDate>
+      <description><![CDATA[<p><strong>121 – 125</strong></p><p><a href="https://www.basketball-reference.com/boxscores/202612030MIA.html">Boxscore</a></p>]]></description>
+    </item>
     <item>
       <title>MIN @ LAC</title>
       <link>https://www.basketball-reference.com/boxscores/202612020LAC.html</link>
