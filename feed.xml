@@ -3,9 +3,23 @@
   <channel>
     <title>jotzudemjan/feed-rss-nba-games</title>
     <link>https://github.com/jotzudemjan/feed-rss-nba-games</link>
-    <description>NBA-Spiele der Saison 2026/27, Stand 05.12.2026, 17:10 Uhr (Europe/Berlin)</description>
+    <description>NBA-Spiele der Saison 2026/27, Stand 06.12.2026, 17:10 Uhr (Europe/Berlin)</description>
     <language>de-de</language>
-    <lastBuildDate>Sat, 05 Dec 2026 16:10 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 16:10 GMT</lastBuildDate>
+    <item>
+      <title>MEM @ POR</title>
+      <link>https://www.basketball-reference.com/boxscores/202612050POR.html</link>
+      <guid isPermaLink="true">https://www.basketball-reference.com/boxscores/202612050POR.html</guid>
+      <pubDate>Sun, 06 Dec 2026 03:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>102 – 88</strong></p><p><a href="https://www.basketball-reference.com/boxscores/202612050POR.html">Boxscore</a></p>]]></description>
+    </item>
+    <item>
+      <title>BOS @ DET</title>
+      <link>https://www.basketball-reference.com/boxscores/202612050DET.html</link>
+      <guid isPermaLink="true">https://www.basketball-reference.com/boxscores/202612050DET.html</guid>
+      <pubDate>Sun, 06 Dec 2026 00:30 GMT</pubDate>
+      <description><![CDATA[<p><strong>117 – 103</strong></p><p><a href="https://www.basketball-reference.com/boxscores/202612050DET.html">Boxscore</a></p>]]></description>
+    </item>
     <item>
       <title>SAS @ DAL</title>
       <link>https://www.basketball-reference.com/boxscores/202612040DAL.html</link>
