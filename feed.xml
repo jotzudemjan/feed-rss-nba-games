@@ -3,9 +3,37 @@
   <channel>
     <title>jotzudemjan/feed-rss-nba-games</title>
     <link>https://github.com/jotzudemjan/feed-rss-nba-games</link>
-    <description>NBA-Spiele der Saison 2026/27, Stand 07.12.2026, 17:10 Uhr (Europe/Berlin)</description>
+    <description>NBA-Spiele der Saison 2026/27, Stand 08.12.2026, 17:10 Uhr (Europe/Berlin)</description>
     <language>de-de</language>
-    <lastBuildDate>Mon, 07 Dec 2026 16:10 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 16:10 GMT</lastBuildDate>
+    <item>
+      <title>BKN @ CHI</title>
+      <link>https://www.basketball-reference.com/boxscores/202612070CHI.html</link>
+      <guid isPermaLink="true">https://www.basketball-reference.com/boxscores/202612070CHI.html</guid>
+      <pubDate>Tue, 08 Dec 2026 01:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>118 – 91</strong></p><p><a href="https://www.basketball-reference.com/boxscores/202612070CHI.html">Boxscore</a></p>]]></description>
+    </item>
+    <item>
+      <title>GSW @ NOP</title>
+      <link>https://www.basketball-reference.com/boxscores/202612070NOP.html</link>
+      <guid isPermaLink="true">https://www.basketball-reference.com/boxscores/202612070NOP.html</guid>
+      <pubDate>Tue, 08 Dec 2026 01:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>120 – 119</strong></p><p><a href="https://www.basketball-reference.com/boxscores/202612070NOP.html">Boxscore</a></p>]]></description>
+    </item>
+    <item>
+      <title>CHA @ TOR</title>
+      <link>https://www.basketball-reference.com/boxscores/202612070TOR.html</link>
+      <guid isPermaLink="true">https://www.basketball-reference.com/boxscores/202612070TOR.html</guid>
+      <pubDate>Tue, 08 Dec 2026 00:30 GMT</pubDate>
+      <description><![CDATA[<p><strong>111 – 117</strong></p><p><a href="https://www.basketball-reference.com/boxscores/202612070TOR.html">Boxscore</a></p>]]></description>
+    </item>
+    <item>
+      <title>MIA @ IND</title>
+      <link>https://www.basketball-reference.com/boxscores/202612070IND.html</link>
+      <guid isPermaLink="true">https://www.basketball-reference.com/boxscores/202612070IND.html</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>110 – 138</strong></p><p><a href="https://www.basketball-reference.com/boxscores/202612070IND.html">Boxscore</a></p>]]></description>
+    </item>
     <item>
       <title>SAC @ DEN</title>
       <link>https://www.basketball-reference.com/boxscores/202612060DEN.html</link>
